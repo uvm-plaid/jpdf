@@ -47,10 +47,11 @@
 >  only F_2 is lost as a contribution of the present paper, since this
 >  was already done in the Esop paper.
 
-We discuss this in Section 1.4, which I think the reviewer is implicitly
-acknowledging... however we appreciate the reviewer's subsequent comments
-about a lack of clarity in Section 4 in their following comments which
-I've addressed in the revision, see below. 
+We discuss this in Section 1.4, which I think the reviewer is
+implicitly acknowledging... however we appreciate the reviewer's
+subsequent comments about a lack of clarity in Section 4 in their
+following comments (a-b) which I've addressed in the revision as
+described below.
  
 >  Formally, an aspect that I had classified as a 'weakness' -- the
 >  fact that there is little insight conveyed as to what enables this
@@ -72,7 +73,7 @@ I've addressed in the revision, see below.
 >  contribution of the present article (in contrast to Section 1)...
 
 This is a subtle issue that does require clarification as the reviewer
-suggestions. With regard to (a), the bit-level operators are not a
+suggests. With regard to (a), the bit-level operators are not a
 clean-up but an extension of the syntax in previous work to
 accommodate use of the cvc5 bit vector theory in our
 implementation. With regard to (b) We did not consider use of cvc5 in
