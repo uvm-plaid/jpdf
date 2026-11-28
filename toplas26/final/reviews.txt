@@ -91,7 +91,10 @@ and (b).
 >  papers in Section 1.1 and a sentence saying that the present
 >  work builds on these.
 
-TODO
+We have revised the first two paragraphs of Section 1.1 and added
+citations to clarify that Overture and Prelude were introduced in
+[34,35] and that this paper builds on that work with specific
+contributions described in Section 1.4.
 
 > - Fig 1: add a brief description of what the second and third
 >  arguments to genshares are about - is the second argument the
@@ -115,7 +118,9 @@ reviewer's first point and to Section 9.2 to address the reviewer's
 second point.
 
 > - line 124: gives -> give; also, strictly speaking, F_p has not been introduced at this point yet
-> 
+
+This has been corrected and F_p defined.
+ 
 > - line 175: the acronyms BDOX and SPDZ are only introduced later (in line 245)
 > 
 > 

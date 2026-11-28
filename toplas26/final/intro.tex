@@ -37,14 +37,16 @@ language design.
 The framework studied in this paper incorporates two languages,
 $\minicat$ and $\metaprot$, that were introduced in previous work
 \cite{skalka-near-ppdp24, skalka-near-esop25} and are further
-developed here. The $\minicat$ language supports direct definition of
-message passing protocols.  It features a \emph{share type} system
-enforcing the confidentiality property of MPC which is called passive
-simulator security. It also features an integrity type systems for
-$\minicat$ that enforces malicious MPC security. Both share types and
-integrity types are supported with the use of an SMT-style constraint
-system.  In addition to security properties, the constraint system
-also supports protocol correctness properties.
+developed here, with specific contributions of this paper described in
+Section \ref{section-related-work}. The $\minicat$ language
+supports direct definition of message passing protocols.  It features
+a \emph{share type} system enforcing the confidentiality property of
+MPC which is called passive simulator security. It also features an
+integrity type systems for $\minicat$ that enforces malicious MPC
+security. Both share types and integrity types are supported with the
+use of an SMT-style constraint system.  In addition to security
+properties, the constraint system also supports protocol correctness
+properties.
 
 While $\minicat$ provides a foundation for low-level MPC protocol
 specification, it does not provide higher-level features such as
@@ -192,19 +194,21 @@ corrupted parties~\cite{evans2018pragmatic,Lindell2017}.
 \emph{Secret sharing} splits a secret value into \emph{shares} that
 allow limited computations but prevent individual parties from
 learning the secret. \emph{Additive secret sharing} is one example: to
-additively share $x \in \mathbb{F}_p$ between two parties, we sample a
-uniform $r \in \mathbb{F}_p$ and gives the shares $x_1=r$ and
-$x_2=x-r$ to the respective parties. To reconstruct the secret, we
-compute $x_1+x_2=x$. Each share by itself is uniform and therefore
-does not reveal $x$, but two shares together uniquely determine $x$.
-This construction is a finite-field \emph{one-time pad} (OTP): for
-every possible $x$, the observed value $x-r$ has the same uniform
+additively share a value $x$ in a finite field with characteristic
+prime $p$ (denoted $\mathbb{F}_p$) between two parties, we sample a
+uniform $r \in \mathbb{F}_p$ and give the shares $x_1=r$ and $x_2=x-r$
+to the respective parties. To reconstruct the secret, we compute
+$x_1+x_2=x$. Each share by itself is uniform and therefore does not
+reveal $x$, but two shares together uniquely determine $x$.  This
+construction is a finite-field \emph{one-time pad} (OTP): for every
+possible $x$, the observed value $x-r$ has the same uniform
 distribution, so even an adversary with unlimited computational power
 learns nothing about $x$. The mask must be fresh for every secret. For
 example, reusing $r$ to mask $x$ and $y$ reveals their difference,
 since $(x-r)-(y-r)=x-y$. In this paper $\ttt{RECON}$ denotes
 reconstruction, and over $\mathbb{F}_2$ additive reconstruction is
-XOR, as used for GMW wire values \cite{goldreich1987play, evans2018pragmatic}.
+XOR, as used for GMW wire values \cite{goldreich1987play,
+  evans2018pragmatic}.
 
 Additive secret sharing is a form of \emph{semi-homomorphic}
 encryption: it allows limited forms of computation without decryption.
