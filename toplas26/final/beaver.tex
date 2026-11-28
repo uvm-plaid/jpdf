@@ -12,7 +12,7 @@ BEAVERTRIP(x) {
   m[x++"c"]@1 + m[x++"c"]@2 == m[x++"c"]@3 
 }
 
-genshares(x:string, i1:cid, i2:cid) { m[x]@i2 := (s[x] + -r[x])@i1; m[x]@i1 := r[x]@i1 }
+secshare(x:string, i1:cid, i2:cid) { m[x]@i2 := (s[x] + -r[x])@i1; m[x]@i1 := r[x]@i1 }
 
 _open(x:string, i1:cid, i2:cid, n:string){ p[x++"n"] := m[x]@i2; m[x++"p"]@i1 := p[x++"n"] + m[x]@i1 }
 
@@ -37,7 +37,7 @@ postcondition: ( RECON(z) == RECON(x) * RECON(y) )
 
 precondition: ( BEAVERTRIP("k") ) 
 main() {
-    genshares("x", 1, 2); genshares("y", 2, 1); genshares("i", 1, 2); genshares("j", 2, 1);
+    secshare("x", 1, 2); secshare("y", 2, 1); secshare("i", 1, 2); secshare("j", 2, 1);
     sum("z","x","y"); mult("k","i","j"); sum("out","z","k");
     open("out");
     out@1 = m["out"]@1; out@2 =  m["out"]@2
@@ -51,7 +51,7 @@ postcondition: ( out@1 == IDEALF() AND out@2 == IDEALF() )
 \begin{fpfig}[t]{2-party gate library with Beaver Triple multiplication extended with illustrative share type annotations.}{fig-beaver-types}
 \footnotesize
 \begin{verbatimtab}
-genshares(x:string, i1:cid, i2:cid) {
+secshare(x:string, i1:cid, i2:cid) {
    m[x++"s"]@i1 := (s[x] + -r[x])@i2; m[x++"s"]@i2 := r[x]@i2;
    [m[x++"s"]@i1,m[x++"s"]@i2] : shares
 }

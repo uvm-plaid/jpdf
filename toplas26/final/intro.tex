@@ -82,8 +82,8 @@ encrypted wire data-- in the case of GMW, these are secret shares.
 \begin{tabular}{cc}
 \begin{tabular}[b]{l}
 \verb+main() {+\\
-\verb+   genshares("x1", 1, 2); genshares("x2", 1, 2);+\\ 
-\verb+   genshares("y1", 2, 1); genshares("y2", 2, 1);+\\ 
+\verb+   secshare("x1", 1, 2); secshare("x2", 1, 2);+\\ 
+\verb+   secshare("y1", 2, 1); secshare("y2", 2, 1);+\\ 
 \verb+   xorgmw("z1", "x1", "y1");+ \\
 \verb+   andgmw("g1", "x1", "y1");+\\
 \verb+   xorgmw("g2", "x2", "y2");+\\
@@ -160,7 +160,7 @@ the outputs are equal to the sum of the reconstructed secret shares
 of the inputs.
 
 In the remainder of the paper we will go into more complete detail
-about the underlying definitions of $\ttt{genshares}$, $\ttt{xorgmw}$,
+about the underlying definitions of $\ttt{secshare}$, $\ttt{xorgmw}$,
 and $\ttt{andgmw}$ (see in particular Figure \ref{fig-gmwprepost} in
 Section \ref{section-metalang} and Figure \ref{fig-gmwsharetypes} in
 Section \ref{section-metaty}). This includes their share type checking that

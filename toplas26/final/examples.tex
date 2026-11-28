@@ -99,7 +99,7 @@ gates, and gate output wire shares are defined as identifiers
 $\mx{g}{1}$ and $\mx{g}{2}$. The function $\ttt{RECON}$
 represents share reconstruction \emph{in constraints} (not the
 protocols themselves). Input gates are
-implemented using the $\ttt{genshares}$ function as described in
+implemented using the $\ttt{secshare}$ function as described in
 Section \ref{section-sty}. The $\ttt{open}$ function
 implements a federation-wide reveal of a shared value through
 share broadcast and reconstruction.
@@ -140,7 +140,7 @@ Figure \ref{fig-beaver-types} presents an illustrative extension of our
 previous gate definitions with share type annotations to enforce
 confidentiality. This annotated variant is not part of the current
 implementation. The core idea is that wire values must be \ttt{share}s. The
-\ttt{genshares} function includes an annotation specifying that all input gates
+\ttt{secshare} function includes an annotation specifying that all input gates
 establish the $\ttt{shares}$ invariant for wire values. In the \ttt{sum}
 function, the \ttt{share} type preconditions for input wires are specified. The
 output wire shares can be declared as \ttt{share}s without any coercion needed,

@@ -4,13 +4,13 @@
 In previous work it was shown that the semantics of $\minicat$ in
 $\mathbb{F}_2$ can be implemented with Datalog
 \cite{skalka-near-ppdp24}, which is a form of constraint
-programming. In this paper we explore using SMT instead which
-has several advantages. SMT is a highly studied and optimized
-system with a variety of theories. In particular, we can leverage
-the cvc5 Bit-Vector theory for verification in $\fieldp{2}$
-and extend verification to abritrary prime fields using 
-Satisfiability Modulo Finite Fields \cite{SMFF}. As we will
-show in subsequent sections, this interpretation supports automated
+programming. In subsequent previous work it was shown that this
+semantics can be extended to arbitrary prime fields via interpretation
+in SMT, specifically Satisfiability Modulo Finite Fields \cite{SMFF}
+\cite{skalka-near-esop25}. In this paper we also consider using the
+highly optimized cvc5 bit vector theory to more efficiently enforce
+properties in an $\mathbb{F}_2$ semantics of $\minicat$.  As we will
+show in subsequent sections, an SMT interpretation supports automated
 enforcement of correctness guarantees as well as static type analysis
 for enforcing confidentiality and integrity properties.  In this
 section we formulate a Hoare Logic for $\minicat$ as a foundation for
@@ -19,14 +19,16 @@ protocol verification.
 \subsection{Constraint Satisfiability and Entailment}
 
 We introduce the following syntax of SMT-style constraints for
-$\minicat$. The language of constraint terms includes field values
-and operations ($+$, $-$, and $*$), and also bit operations
-(construction $\bv{\cdot}$, summation $\oplus$, and subtraction
-$\ominus$). We note that bit vector operations are included \emph{only}
-in the constraint language-- they allow us to leverage cvc5 bit vector
-operations and constraints, while protocols (circuits) themselves
-still manipulate individual bits. We illustrate how this can be used for
-verification in Section \ref{section-examples}.
+$\minicat$. The language of constraint terms includes field values and
+operations ($+$, $-$, and $*$), and also bit operations (construction
+$\bv{\cdot}$, summation $\oplus$, and subtraction $\ominus$) which
+extend the constraint syntax of previous work
+\cite{skalka-near-ppdp24,skalka-near-esop25}. We note that bit vector
+operations are included \emph{only} in the constraint language-- they
+allow us to leverage cvc5 bit vector operations and constraints, while
+protocols (circuits) themselves still manipulate individual bits. We
+illustrate how this can be used for verification in Section
+\ref{section-examples}.
 $$
 \begin{array}{rclr}
   \phi &::=& v \mid x \mid \phi \fplus \phi \mid \phi \fminus \phi \mid \phi \ftimes \phi

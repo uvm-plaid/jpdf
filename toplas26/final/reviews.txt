@@ -1,0 +1,153 @@
+> From Associate Editor David Naumann:
+> 
+> Recommendation #1: Minor Revision
+> 
+> Associate Editor Comments for Author: Thank you for submitting the
+> revision and log of changes.  The second round reviews all favor
+> acceptance but raise a few issues that should be addressed for the
+> final version.  The first review points out some confusions apropos
+> positioning with respect to the ESOP version which should be
+> addressed.  The third review raises a question that should be
+> addressed somehow.  It also points out some repetitiveness that should
+> be addressed, but it is not necessary to follow the review's
+> restructuring suggestions.
+> 
+> The second reviewer asked a question which I forwarded anonymously to
+> the contact author, Christian Skalka.  The reviewer finds Skalka's
+> answer satisfactory, and requests that revisions be made as proposed
+> in the anwser.  (From the answer: "We can certainly break that figure
+> into two separate figures with more understandable captions as the
+> reviewer suggests, and elaborate the text in Section 9.1
+> appropriately.")
+> 
+> Please submit a revised version together with log of whether and how
+> it addresses points raised in the second round reviews.
+> 
+> - - - - - - - - - -
+> 
+> From the reviewers:
+> 
+> Referee: 1
+> 
+> Comments to the Author
+> I thank the authors for submitting a revised version; the explanations
+> and modifications address the issues I raised.
+> 
+> The new material in Section 1.1, the improved outline of the article
+> in Section 1.3 (and Figure 2), and the expanded discussion of related
+> work in Section 1.4 significantly improve the on-ramp.
+> Also, a (short) discussion of future work has been added.
+> 
+> Before final acceptance I recommend that the following issues be
+> addressed:
+> 
+> - the revision's Section 1 doesn't position the article as the journal
+>  version of the Esop paper any longer but as a separate contribution.
+>  As a consequence, the support for general prime fields rather than
+>  only F_2 is lost as a contribution of the present paper, since this
+>  was already done in the Esop paper.
+
+We discuss this in Section 1.4, which I think the reviewer is implicitly
+acknowledging... however we appreciate the reviewer's subsequent comments
+about a lack of clarity in Section 4 in their following comments which
+I've addressed in the revision, see below. 
+ 
+>  Formally, an aspect that I had classified as a 'weakness' -- the
+>  fact that there is little insight conveyed as to what enables this
+>  generalization (beyond improved SMT solvers) -- becomes moot for the
+>  present revision. The (now reworded) introduction of Section 4
+>  clarifies that this generalization is due to the introduction of
+>  explicit constraints. But two aspects still require some
+>  clarification:
+> 
+>  a) these constraints are introduced in Section 4.1 of all three
+>  papers (Esop, initial submission of the article, present revision
+>  R1) - but the grammar of constraints in R1 is strictly larger than
+>  in both earlier versions by including bit-level operators. Did the
+>  inclusion of bit-level operators require actual work (insight), or
+>  is this mostly a presentational clean-up?  I suspect the latter.
+> 
+>  b) the introduction of Section 4 doesn't mention the Esop paper, so
+>  here, it reads as if the move to SMT-interpretable constraints is a
+>  contribution of the present article (in contrast to Section 1)...
+
+This is a subtle issue that does require clarification as the reviewer
+suggestions. With regard to (a), the bit-level operators are not a
+clean-up but an extension of the syntax in previous work to
+accommodate use of the cvc5 bit vector theory in our
+implementation. With regard to (b) We did not consider use of cvc5 in
+the ESOP version, nor did we consider verification of Bristol circuits
+that leverages the bit vector theory so this is non-trivial new work
+(albeit a minor extension to the constraint syntax). We have revised
+the introduction of Section 4 and the first part of Section 4.1 (where
+the constraint syntax is introduced) to clarify this and address (a)
+and (b).
+
+> - the new text in Section 1.1 reads as if Overture and Prelude were
+>  entirely new languages (no citations), making the lines "Prelude /
+>  Overture 1" and "Prelude / Overture 2" later in Fig 3 come as a
+>  surprise to the reader. Consider adding citations to the earlier
+>  papers in Section 1.1 and a sentence saying that the present
+>  work builds on these.
+> 
+> - Fig 1: add a brief description of what the second and third
+>  arguments to genshares are about - is the second argument the
+>  'client' executing this operation?
+> 
+>  Also I note that the genshare function introduced on page 18 (lines
+>  853/4) only takes 2 arguments, whereas the one in Fig 1, which maybe
+>  intended to be the one defined in Fig 25 (2-party gate library),
+>  takes 3 arguments.
+> 
+> - line 124: gives -> give; also, strictly speaking, F_p has not been introduced at this point yet
+> 
+> - line 175: the acronyms BDOX and SPDZ are only introduced later (in line 245)
+> 
+> 
+> Referee: 2
+> 
+> Comments to the Author
+> 
+> I am confused with Fig.23 (and what used to be Fig.21 in the original
+> submission). There are two tables one above the other and the caption
+> only describes the below one.
+> 
+> Why did you split them into two tables? It seems the comparison with
+> your old work and the current one extends only to GMW circuits? What
+> about other ones? Either way, I think it is very confusing and should
+> be split into figures with description for why the comparison does not
+> extend to all the circuits.
+> 
+> Referee: 3
+> 
+> Comments to the Author
+> 
+> Overall I think the revision adequately addresses the original round
+> of feedback. I think some of the added writing could still use another
+> pass, and the eval revisions raised one more main question, but
+> otherwise I'd be happy to see the paper accepted.
+> 
+> In more detail:
+> 
+> - The requested background and motivational content now exists in the
+>   revision, but the writing can be tough to follow. Structurally the
+>   intro is about three or four sections in one. The current flow is
+>   basic intro -> overview -> background -> more overview and roadmap
+>   -> contributions --> related work, all in one section! It would be
+>   more understandable to have separate intro, motivation/bg, (key
+>   ideas if needed), and related work sections. Even locally to a
+>   subsection, the writing can be choppy and repetitive as well...  For
+>   example, the "The specification of an MPC protocol is called its
+>   ideal functionality..." sentence is abrupt on line 85 and almost
+>   word-for-word repeated on line 115.
+> 
+> - On a positive note, the distinction between the prior
+>   Prelude/Overture works is much clearer now, and Figure 2 really
+>   helps with understanding how the many technical pieces fit together.
+> 
+> - (9.3) Why is the annotated variant not part of the current
+>   implementation? Is it just more time + engineering to add? If it's
+>   just a little more effort, I think it should be added---I think it
+>   weakens the eval to have a case study that isn't actually
+>   implementable, but maybe I'm misinterpreting the disclaimer here.
+> 
