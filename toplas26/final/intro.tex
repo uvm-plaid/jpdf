@@ -34,26 +34,29 @@ language design.
 
 \subsection{The $\metaprot/\minicat$ Language Framework}
 
-Our language framework incorporates two languages. The $\minicat$
-language supports direct definition of message passing protocols.  In
-this work we develop a \emph{share type} system enforcing the
-confidentiality property of MPC which is called passive simulator
-security. We also develop and integrity type systems for $\minicat$
-that enforces malicious MPC security. Both share types and integrity
-types are supported with the use of an SMT-style constraint system.
-In addition to security properties, the constraint system also
-supports protocol correctness properties.
+The framework studied in this paper incorporates two languages,
+$\minicat$ and $\metaprot$, that were introduced in previous work
+\cite{skalka-near-ppdp24, skalka-near-esop25} and are further
+developed here. The $\minicat$ language supports direct definition of
+message passing protocols.  It features a \emph{share type} system
+enforcing the confidentiality property of MPC which is called passive
+simulator security. It also features an integrity type systems for
+$\minicat$ that enforces malicious MPC security. Both share types and
+integrity types are supported with the use of an SMT-style constraint
+system.  In addition to security properties, the constraint system
+also supports protocol correctness properties.
 
 While $\minicat$ provides a foundation for low-level MPC protocol
 specification, it does not provide higher-level features such as
 function definitions, and the share and integrity type systems are not
-automated. So we define the $\metaprot$ language as a higher-level
-metaprogramming language that evaluates to $\minicat$ protocols.
-$\metaprot$ supports compositional definition of protocol components
-and also supports automation of constraint verification and type
-checking especially by leveraging SMT automation.  Thus $\metaprot$
-program analysis automates security and correctness properties of the
-low-level $\minicat$ protocols that $\metaprot$ programs evaluate to.
+automated. This motivates definition of the $\metaprot$ language as a
+higher-level metaprogramming language that evaluates to $\minicat$
+protocols.  $\metaprot$ supports compositional definition of protocol
+components and also supports automation of constraint verification and
+type checking especially by leveraging SMT automation.  Thus
+$\metaprot$ program analysis automates security and correctness
+properties of the low-level $\minicat$ protocols that $\metaprot$
+programs evaluate to.
 
 The specification of an MPC protocol is called its \emph{ideal
 functionality} and a standard approach \cite{269581} is to implement
