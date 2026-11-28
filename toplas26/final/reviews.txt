@@ -122,8 +122,10 @@ second point.
 This has been corrected and F_p defined.
  
 > - line 175: the acronyms BDOX and SPDZ are only introduced later (in line 245)
-> 
-> 
+
+This has been corrected.
+
+ 
 > Referee: 2
 > 
 > Comments to the Author
