@@ -99,8 +99,9 @@ gates, and gate output wire shares are defined as identifiers
 $\mx{g}{1}$ and $\mx{g}{2}$. The function $\ttt{RECON}$
 represents share reconstruction \emph{in constraints} (not the
 protocols themselves). Input gates are
-implemented using the $\ttt{secshare}$ function as described in
-Section \ref{section-sty}. The $\ttt{open}$ function
+implemented using the $\ttt{secshare}$ function which generates
+shares using the instantiation of $\genshares$ as described in
+Section \ref{section-sty-genshares}. The $\ttt{open}$ function
 implements a federation-wide reveal of a shared value through
 share broadcast and reconstruction.
 

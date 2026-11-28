@@ -89,7 +89,9 @@ and (b).
 >  surprise to the reader. Consider adding citations to the earlier
 >  papers in Section 1.1 and a sentence saying that the present
 >  work builds on these.
-> 
+
+TODO
+
 > - Fig 1: add a brief description of what the second and third
 >  arguments to genshares are about - is the second argument the
 >  'client' executing this operation?
@@ -98,7 +100,19 @@ and (b).
 >  853/4) only takes 2 arguments, whereas the one in Fig 1, which maybe
 >  intended to be the one defined in Fig 25 (2-party gate library),
 >  takes 3 arguments.
-> 
+
+Both of these comments are highlight a source of confusion in our
+(previous) naming scheme. The genshare function in Section 5 is a
+generalized specification of secret share generation, one part (the
+other being recon) of a secret sharing scheme (see in particular
+[29]). The genshare function that had appeared in Figure 1 and defined
+in Figure 25 encapsulates both an instantiation of genshares using
+additive sharing and a distribution of shares. To eliminate this
+confusion we have renamed the latter "secshare", updated Figures 1,
+25, and 26, and also added commentary to Section 1.1 to address the
+reviewer's first point and to Section 9.2 to address the reviewer's
+second point.
+
 > - line 124: gives -> give; also, strictly speaking, F_p has not been introduced at this point yet
 > 
 > - line 175: the acronyms BDOX and SPDZ are only introduced later (in line 245)
