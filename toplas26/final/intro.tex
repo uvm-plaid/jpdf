@@ -279,7 +279,9 @@ arbitrary inputs, messages, and local computations. Malicious security
 therefore combines confidentiality and
 integrity~\cite{evans2018pragmatic}.
 
-BDOZ and SPDZ protect integrity using \emph{authenticated
+The  Bendlin-Damg{\aa}rd-Orland-Zakarias (BDOZ) and
+Smart-Damg{\aa}rd-Pastro-Zakarias (SPDZ)
+protocols protect integrity using \emph{authenticated
   shares}~\cite{SPDZ1, SPDZ2, BDOZ, 10.1007/978-3-030-68869-1_3}. A
 \emph{message authentication code} (MAC) is a tag that binds a value
 to secret authentication information; in these protocols, another
@@ -463,8 +465,7 @@ evaluates to a share-typable $\minicat$ protocol (Theorem
 
 In Section \ref{section-examples} we develop and discuss extended
 example applications of our type analyses to real protocols including
-the Goldreich-Micali-Wigderson (GMW), Ben-Or-Goldwasser-Widgerson
-(BGW), and Bendlin-Damgard-Orland-Zakarias (BDOZ). We also summarize
+GMW, Ben-Or-Goldwasser-Widgerson (BGW), and BDOZ. We also summarize
 our implementation of the $\metaprot$ Hoare logic and evaluate
 verification of both binary and arithmetic gate and circuit
 properties. Our implementation integrates with cvc5 SMT to support
