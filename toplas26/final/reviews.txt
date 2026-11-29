@@ -110,12 +110,12 @@ Both of these comments are highlight a source of confusion in our
 generalized specification of secret share generation, one part (the
 other being recon) of a secret sharing scheme (see in particular
 [29]). The genshare function that had appeared in Figure 1 and defined
-in Figure 25 encapsulates both an instantiation of genshares using
-additive sharing and a distribution of shares. To eliminate this
-confusion we have renamed the latter "secshare", updated Figures 1,
-25, and 26, and also added commentary to Section 1.1 to address the
-reviewer's first point and to Section 9.2 to address the reviewer's
-second point.
+in Figure 26 (new numbering in revision) encapsulates both an
+instantiation of genshares using additive sharing and a distribution
+of shares. To eliminate this confusion we have renamed the latter
+"secshare", updated Figures 1, 26, and 27, and also added commentary
+to Section 1.1 to address the reviewer's first point and to Section
+9.2 to address the reviewer's second point.
 
 > - line 124: gives -> give; also, strictly speaking, F_p has not been introduced at this point yet
 
@@ -143,7 +143,6 @@ This has been corrected.
 The top figure contains the verification time results for circuit libraries (i.e., verification of generalized pre- and post-conditions of gate functions) using our new implementation in various field sizes, and the bottom figure contains the verification times for full binary circuit definitions (that use our gate function libraries), in both our new and old [34] implementations. The reason they are in two separate tables is because their intent is different. The intent of the upper table is to illustrate the effect of increasing the field size on library verification. The intent of the lower table is to highlight the benefits of our compositional verification approach, versus a whole-program verification approach as previously implemented.  Since we used Bristol Circuits for full circuit examples, and Bristol Circuits are binary, we restricted the latter consideration (i.e., the lower table) to GMW since larger fields were not needed for these examples. Also, the GMW results are a best case scenario for the comparison between compositional and whole-program verification— that is, whole program analysis of secure circuits using the Beaver libraries would be much slower than using GMW libraries, while compositional verification of secure circuits using the Beaver libraries would be similar to verification using GMW libraries. Note these figures are also discussed in text in Section 9.1, though that text can also use clarification to reduce the confusion pointed out by the reviewer.
 
 
-> 
 > Referee: 3
 > 
 > Comments to the Author
