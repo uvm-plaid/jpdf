@@ -34,8 +34,6 @@ We have considered field sizes typically used to encode binary, 16
 bit, 32 bit, and 64 bit integers. We ran all experiments on an Intel(R)
 Core(TM) Ultra 7 255H CPU. Results are presented in Figure \ref{fig-preludetest}.
 
-\preludetestfig
-
 We found that verification of library components was efficient even up to large
 field sizes. Since typing is compositional (see, e.g., Figure
 \ref{fig-beaver-types} for an illustrative extension), verification of gate
@@ -59,6 +57,10 @@ poorly in all these circuits. We believe the optimizations that make the
 bit-vector solver efficient in these cases are unavailable to the SMFF solver,
 even when it runs in $\mathbb{F}_2$. In all but the simplest cases, it did
 not finish.
+
+\preludetestfiglibs
+
+\preludetestfigbristol
 
 \solvetimescatterfig
 
