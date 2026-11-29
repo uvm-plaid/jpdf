@@ -202,4 +202,8 @@ to eliminate the abruptness and repetition of the previous narrative.
 >   weakens the eval to have a case study that isn't actually
 >   implementable, but maybe I'm misinterpreting the disclaimer here.
 
-
+Implementing type checking as described in Section 8 is a non-trivial
+task and beyond the scope of the current work, which is already complex
+and difficult to explain as the reviewer notes. However this is an
+interesting topic for future work. We have added relevant text to Sections
+9.3 and 10.1 to clarify this point.
