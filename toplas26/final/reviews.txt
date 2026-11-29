@@ -140,8 +140,31 @@ This has been corrected.
 > be split into figures with description for why the comparison does not
 > extend to all the circuits.
 
-The top figure contains the verification time results for circuit libraries (i.e., verification of generalized pre- and post-conditions of gate functions) using our new implementation in various field sizes, and the bottom figure contains the verification times for full binary circuit definitions (that use our gate function libraries), in both our new and old [34] implementations. The reason they are in two separate tables is because their intent is different. The intent of the upper table is to illustrate the effect of increasing the field size on library verification. The intent of the lower table is to highlight the benefits of our compositional verification approach, versus a whole-program verification approach as previously implemented.  Since we used Bristol Circuits for full circuit examples, and Bristol Circuits are binary, we restricted the latter consideration (i.e., the lower table) to GMW since larger fields were not needed for these examples. Also, the GMW results are a best case scenario for the comparison between compositional and whole-program verification— that is, whole program analysis of secure circuits using the Beaver libraries would be much slower than using GMW libraries, while compositional verification of secure circuits using the Beaver libraries would be similar to verification using GMW libraries. Note these figures are also discussed in text in Section 9.1, though that text can also use clarification to reduce the confusion pointed out by the reviewer.
+The top figure contains the verification time results for circuit
+libraries (i.e., verification of generalized pre- and post-conditions
+of gate functions) using our new implementation in various field
+sizes, and the bottom figure contains the verification times for full
+binary circuit definitions (that use our gate function libraries), in
+both our new and old [34] implementations. The reason they are in two
+separate tables is because their intent is different. The intent of
+the upper table is to illustrate the effect of increasing the field
+size on library verification. The intent of the lower table is to
+highlight the benefits of our compositional verification approach,
+versus a whole-program verification approach as previously
+implemented.  Since we used Bristol Circuits for full circuit
+examples, and Bristol Circuits are binary, we restricted the latter
+consideration (i.e., the lower table) to GMW since larger fields were
+not needed for these examples. Also, the GMW results are a best case
+scenario for the comparison between compositional and whole-program
+verification— that is, whole program analysis of secure circuits using
+the Beaver libraries would be much slower than using GMW libraries,
+while compositional verification of secure circuits using the Beaver
+libraries would be similar to verification using GMW libraries.
 
+In our revision we have split this Figure into two separate Figures as
+suggested, with better explanation in their captions. We have also
+thoroughly rewritten Section 9.1 to clarify these points and explain
+the results shown in these Figures (now numbered 23 and 24).
 
 > Referee: 3
 > 
