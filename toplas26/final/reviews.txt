@@ -188,7 +188,10 @@ the results shown in these Figures (now numbered 23 and 24).
 >   example, the "The specification of an MPC protocol is called its
 >   ideal functionality..." sentence is abrupt on line 85 and almost
 >   word-for-word repeated on line 115.
-> 
+
+We have rewritten the text in the introduction Sections 1.1 and 1.2
+to eliminate the abruptness and repetition of the previous narrative.
+
 > - On a positive note, the distinction between the prior
 >   Prelude/Overture works is much clearer now, and Figure 2 really
 >   helps with understanding how the many technical pieces fit together.
@@ -198,4 +201,5 @@ the results shown in these Figures (now numbered 23 and 24).
 >   just a little more effort, I think it should be added---I think it
 >   weakens the eval to have a case study that isn't actually
 >   implementable, but maybe I'm misinterpreting the disclaimer here.
-> 
+
+

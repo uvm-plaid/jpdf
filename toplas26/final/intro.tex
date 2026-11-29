@@ -60,29 +60,33 @@ $\metaprot$ program analysis automates security and correctness
 properties of the low-level $\minicat$ protocols that $\metaprot$
 programs evaluate to.
 
-The specification of an MPC protocol is called its \emph{ideal
-functionality} and a standard approach \cite{269581} is to implement
-ideal functionalities as either arithmetic or boolean circuits. An
-advantage of this is that subprotocols for primitive operations, such
-as addition and multiplication, or logic gates, can be implemented and
-optimized as subprotocols. Consider the example of a two-bit adder
-binary circuit in Figure \ref{fig-adder}. The ideal functionality of
-the circuit is two-bit vector addition (ignoring carry). On the left
-is a $\metaprot$ program that implements the protocol by ``wiring''
-secure logic gates implemented using the Goldreich-Micali-Wigderson
-(GMW) protocol~\cite{goldreich1987play}. These are encapsulated in the
+The high-level intent of an MPC protocol is to implement a specified
+function with inputs from multiple parties such that the inputs remain
+private while the output(s) is/are revealed to all participants and
+is/are correct with regard to the function specification.  This
+specification is called the \emph{ideal functionality} and a standard
+approach \cite{269581} is to implement ideal functionalities as either
+arithmetic or boolean circuits. An advantage of this is that
+subprotocols for primitive operations, such as addition and
+multiplication, or logic gates, can be implemented and optimized as
+subprotocols. Consider the example of a two-bit adder binary circuit
+in Figure \ref{fig-adder}. The ideal functionality of the circuit is
+two-bit vector addition (ignoring carry). On the left is a $\metaprot$
+program that implements the protocol by ``wiring'' secure logic gates
+implemented using the Goldreich-Micali-Wigderson (GMW)
+protocol~\cite{goldreich1987play}. These are encapsulated in the
 $\ttt{xorgmw}$ and $\ttt{andgmw}$ definitions. In the first lines of
 the program, clients 1 and 2 each generate and distribute secret
 shares of their secret bits-- $x_1$ and $x_2$ for client 1, and $y_1$
-and $y_2$ for client 2-- using the $\ttt{secshare}$ function. In general
-$\ttt{secshare(}x,\cid_1,\cid_2\ttt{)}$ encapsulates client $\cid_1$
-generating two shares of their secret $x$ and sending one to $\cid_2$
-and keeping one for themselves. Shares are identified in the program
-by strings $\ttt{"x1"}$, $\ttt{"y1"}$, etc., as are the gates in the
-protocol. So the circuit is wired in the same way as the logic circuit
-diagram on the right. Each gate specifies a subprotocol where the
-operations are performed on encrypted wire data-- in the case of GMW,
-these are secret shares.
+and $y_2$ for client 2-- using the $\ttt{secshare}$ function. In
+general $\ttt{secshare(}x,\cid_1,\cid_2\ttt{)}$ encapsulates client
+$\cid_1$ generating two shares of their secret $x$ and sending one to
+$\cid_2$ and keeping one for themselves. Shares are identified in the
+program by strings $\ttt{"x1"}$, $\ttt{"y1"}$, etc., as are the gates
+in the protocol. So the circuit is wired in the same way as the logic
+circuit diagram on the right. Each gate specifies a subprotocol where
+the operations are performed on encrypted wire data-- in the case of
+GMW, these are secret shares.
 
 
 \begin{fpfig}[t]{A two-bit adder circuit (without carry) in $\metaprot$ with
@@ -180,16 +184,16 @@ and $\minicat$ support low-level protocol specification.
 
 \subsection{A Brief Introduction to MPC Protocols}
 
-An MPC protocol allows a collection of parties to compute a function
-of their private inputs without revealing those inputs to each other.
-The function to be computed is typically called the \emph{ideal
-  functionality}, and a correct protocol must produce the same output
-as the ideal functionality. An MPC protocol is secure if it reveals no
-additional information to the parties beyond what is intentionally
-revealed by the ideal functionality. The information available to a
-party (its input, randomness, received messages, and outputs) is
-called its \emph{view}; an adversary can observe the views of all
-corrupted parties~\cite{evans2018pragmatic,Lindell2017}.
+As mentioned above, an MPC protocol allows a collection of parties to
+compute a function-- i.e., the ideal functionality-- of their private
+inputs without revealing those inputs to each other, and a correct
+protocol must produce the same output as the ideal functionality. An
+MPC protocol is secure if it reveals no additional information to the
+parties beyond what is intentionally revealed by the ideal
+functionality. The information available to a party (its input,
+randomness, received messages, and outputs) is called its \emph{view};
+an adversary can observe the views of all corrupted
+parties~\cite{evans2018pragmatic,Lindell2017}.
 
 \emph{Secret sharing} splits a secret value into \emph{shares} that
 allow limited computations but prevent individual parties from
