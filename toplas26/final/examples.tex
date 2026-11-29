@@ -61,24 +61,24 @@ For a concrete comparison of how compositionality can reduce solve
 time in arithmetic circuits, we considered correctness verification of
 GMW versions of various ``Bristol Fashion'' circuits \cite{bristol} in
 $\metaprot$ with and without postconditions-- i.e., compositional
-vs.~whole-program verification. The full example of a 2-Bit addition
-circuit with correctness has already been illustrated in Figure
-\ref{fig-adder}, and our larger examples follow this model. Since
-Bristol Circuits are binary, GMW is adequate for secure Bristol
-circuit implementations, and also GMW results is a best-case scenario
-for the comparison between compositional and whole-program
+vs.~whole-program verification. A full example of the 2-Bit addition
+circuit with correctness specification has already been illustrated in
+Figure \ref{fig-adder}, and our larger examples follow this
+model. Since Bristol Circuits are binary, GMW is adequate for secure
+Bristol circuit implementations, and also GMW results is a best-case
+scenario for the comparison between compositional and whole-program
 verification given the simplicity of GMW gate definitions.
 
 We considered 2, 8, and 64-bit vector zero-test, 2 and 64-Bit
 addition, and 64-bit subtraction circuits.  We considered both the
 cvc5 Bit-Vector and SMFF theories as proof engines for these binary
 circuits. Circuit sizes given in numbers of gates and verification
-time results are given in Figure \ref{fig-preludetestbristol}.
+time results are shown in Figure \ref{fig-preludetestbristol}.
 postconditions. These results, and the scatter plot shown in Figure
 \ref{fig-solve-time-scatter}, demonstrate that the compositional use
 of customized postconditions improves verification time by orders of
-magnitude, especially for 64-bit addition and subtraction, which have
-the most gates of all the circuits we tested. We note that the SMFF
+magnitude, especially for 64-bit addition and subtraction containing
+the most gates of all the circuits tested. We note that the SMFF
 solver fared poorly in all these circuits. We believe the
 optimizations that make the bit-vector solver efficient in these cases
 are unavailable to the SMFF solver, even when it runs in
