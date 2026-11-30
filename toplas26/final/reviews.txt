@@ -122,17 +122,17 @@ contributions described in Section 1.4.
 >  intended to be the one defined in Fig 25 (2-party gate library),
 >  takes 3 arguments.
 
-Both of these comments are highlight a source of confusion in our
-(previous) naming scheme. The genshare function in Section 5 is a
-generalized specification of secret share generation, one part (the
-other being recon) of a secret sharing scheme (see in particular
-[29]). The genshare function that had appeared in Figure 1 and defined
-in Figure 26 (new numbering in revision) encapsulates both an
-instantiation of genshares using additive sharing and a distribution
-of shares. To eliminate this confusion we have renamed the latter
-"secshare", updated Figures 1, 26, and 27, and also added commentary
-to Section 1.1 to address the reviewer's first point and to Section
-9.2 to address the reviewer's second point.
+Both of these comments helpfully point out a source of confusion in
+our (previous) naming scheme. The genshare function in Section 5 is a
+generalized specification of secret share generation, which is one
+part (the other being recon) of a secret sharing scheme (see in
+particular [29]). The genshare function that had appeared in Figure 1
+and defined in Figure 26 (new numbering in revision) encapsulates both
+an instantiation of genshares using additive sharing and a
+distribution of shares. To eliminate this confusion we have renamed
+the latter "secshare", updated Figures 1, 26, and 27, and also added
+commentary to Section 1.1 to address the reviewer's first point and to
+Section 9.2 to address the reviewer's second point.
 
 > - line 124: gives -> give; also, strictly speaking, F_p has not been introduced at this point yet
 
