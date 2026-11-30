@@ -2,7 +2,7 @@ Thanks very much to the Associate Editor and anonymous reviewers for
 their comments on our last revision. We have considered them carefully
 and prepared a revised version for resubmission. This document is a
 log of our changes, see below for descriptions of how comments were
-addressed in our revision.
+addressed in our revision for each point.
 
 > From Associate Editor David Naumann:
 > 
