@@ -1,3 +1,9 @@
+Thanks very much to the Associate Editor and anonymous reviewers for
+their comments on our last revision. We have considered them carefully
+and prepared a revised version for resubmission. This document is a
+log of our changes, see below for descriptions of how comments were
+addressed in our revision.
+
 > From Associate Editor David Naumann:
 > 
 > Recommendation #1: Minor Revision
@@ -7,11 +13,19 @@
 > acceptance but raise a few issues that should be addressed for the
 > final version.  The first review points out some confusions apropos
 > positioning with respect to the ESOP version which should be
-> addressed.  The third review raises a question that should be
+> addressed.
+
+As detailed below we have revised Section 4 to address this confusion.
+
+> The third review raises a question that should be
 > addressed somehow.  It also points out some repetitiveness that should
 > be addressed, but it is not necessary to follow the review's
 > restructuring suggestions.
-> 
+
+As detailed below we have addressed the reviewer's question by revising
+text in Sections 9 and 10, and have eliminated the repetitiveness noted
+by the reviewer.
+
 > The second reviewer asked a question which I forwarded anonymously to
 > the contact author, Christian Skalka.  The reviewer finds Skalka's
 > answer satisfactory, and requests that revisions be made as proposed
@@ -19,7 +33,10 @@
 > into two separate figures with more understandable captions as the
 > reviewer suggests, and elaborate the text in Section 9.1
 > appropriately.")
-> 
+
+We have updated the figure and Section 9 as I proposed in my previous
+answer. Details of these updates can be found below.
+ 
 > Please submit a revised version together with log of whether and how
 > it addresses points raised in the second round reviews.
 > 
@@ -203,7 +220,10 @@ to eliminate the abruptness and repetition of the previous narrative.
 >   implementable, but maybe I'm misinterpreting the disclaimer here.
 
 Implementing type checking as described in Section 8 is a non-trivial
-task and beyond the scope of the current work, which is already complex
-and difficult to explain as the reviewer notes. However this is an
-interesting topic for future work. We have added relevant text to Sections
-9.3 and 10.1 to clarify this point.
+task and beyond the scope of the current work, which is already
+complex and difficult to explain as the reviewer notes. It would
+require a significant modification of the parser, full implementation
+of type checking of the abstract syntax, and modification of the
+Prelude toolchain. However this is an interesting topic for future
+work. We have added relevant text to Sections 9.3 and 10.1 to clarify
+this point.
