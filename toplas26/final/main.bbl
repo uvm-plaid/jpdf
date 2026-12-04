@@ -1,0 +1,375 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{38}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{}, \showDOI{}, and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showDOI}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showDOI #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showDOI      \undefined \def \showDOI       #1{#1}\fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Acay et~al\mbox{.}(2024)]%
+        {viaduct-UC}
+\bibfield{author}{\bibinfo{person}{C. Acay}, \bibinfo{person}{J. Gancher}, \bibinfo{person}{R. Recto}, {and} \bibinfo{person}{A. Myers}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Secure Synthesis of Distributed Cryptographic Applications}. In \bibinfo{booktitle}{\emph{2024 IEEE 37th Computer Security Foundations Symposium (CSF)}}. \bibinfo{publisher}{IEEE Computer Society}, \bibinfo{address}{Los Alamitos, CA, USA}, \bibinfo{pages}{315--330}.
+\newblock
+\showISSN{2374-8303}
+\urldef\tempurl%
+\url{https://doi.org/10.1109/CSF61375.2024.00021}
+\showDOI{\tempurl}
+
+
+\bibitem[Acay et~al\mbox{.}(2021)]%
+        {10.1145/3453483.3454074}
+\bibfield{author}{\bibinfo{person}{Co\c{s}ku Acay}, \bibinfo{person}{Rolph Recto}, \bibinfo{person}{Joshua Gancher}, \bibinfo{person}{Andrew~C. Myers}, {and} \bibinfo{person}{Elaine Shi}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Viaduct: An Extensible, Optimizing Compiler for Secure Distributed Programs}. In \bibinfo{booktitle}{\emph{Proceedings of the 42nd ACM SIGPLAN International Conference on Programming Language Design and Implementation}} (Virtual, Canada) \emph{(\bibinfo{series}{PLDI 2021})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{740--755}.
+\newblock
+\showISBNx{9781450383912}
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3453483.3454074}
+\showDOI{\tempurl}
+
+
+\bibitem[Almeida et~al\mbox{.}(2018)]%
+        {almeida2018enforcing}
+\bibfield{author}{\bibinfo{person}{Jos{\'e}~Bacelar Almeida}, \bibinfo{person}{Manuel Barbosa}, \bibinfo{person}{Gilles Barthe}, \bibinfo{person}{Hugo Pacheco}, \bibinfo{person}{Vitor Pereira}, {and} \bibinfo{person}{Bernardo Portela}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Enforcing ideal-world leakage bounds in real-world secret sharing MPC frameworks}. In \bibinfo{booktitle}{\emph{2018 IEEE 31st Computer Security Foundations Symposium (CSF)}}. IEEE, \bibinfo{pages}{132--146}.
+\newblock
+
+
+\bibitem[Archer et~al\mbox{.}(2019)]%
+        {bristol}
+\bibfield{author}{\bibinfo{person}{David Archer}, \bibinfo{person}{Victor~Arribas Abril}, \bibinfo{person}{Steve Lu}, \bibinfo{person}{Pieter Maene}, \bibinfo{person}{Nele Mertens}, \bibinfo{person}{Danilo Sijacic}, {and} \bibinfo{person}{Nigel Smart}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \bibinfo{title}{Bristol Fashion MPC Circuits.}
+\newblock \bibinfo{howpublished}{\url{https://nigelsmart.github.io/MPC-Circuits/}}.
+\newblock
+
+
+\bibitem[Barthe et~al\mbox{.}(2019)]%
+        {barthe2019probabilistic}
+\bibfield{author}{\bibinfo{person}{Gilles Barthe}, \bibinfo{person}{Justin Hsu}, {and} \bibinfo{person}{Kevin Liao}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{A probabilistic separation logic}.
+\newblock \bibinfo{journal}{\emph{Proc. ACM Program. Lang.}} \bibinfo{volume}{4}, \bibinfo{number}{POPL}, Article \bibinfo{articleno}{55} (\bibinfo{date}{dec} \bibinfo{year}{2019}), \bibinfo{numpages}{30}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3371123}
+\showDOI{\tempurl}
+
+
+\bibitem[Baum et~al\mbox{.}(2020)]%
+        {cryptoeprint:2020/1410}
+\bibfield{author}{\bibinfo{person}{Carsten Baum}, \bibinfo{person}{Alex~J. Malozemoff}, \bibinfo{person}{Marc~B. Rosen}, {and} \bibinfo{person}{Peter Scholl}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \bibinfo{title}{Mac'n'Cheese: Zero-Knowledge Proofs for Boolean and Arithmetic Circuits with Nested Disjunctions}.
+\newblock \bibinfo{howpublished}{Cryptology {ePrint} Archive, Paper 2020/1410}.
+\newblock
+\urldef\tempurl%
+\url{https://eprint.iacr.org/2020/1410}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Beaver(1991)]%
+        {beaver1991efficient}
+\bibfield{author}{\bibinfo{person}{Donald Beaver}.} \bibinfo{year}{1991}\natexlab{}.
+\newblock \showarticletitle{Efficient multiparty protocols using circuit randomization}. In \bibinfo{booktitle}{\emph{Annual international cryptology conference}}. Springer, \bibinfo{pages}{420--432}.
+\newblock
+
+
+\bibitem[Bendlin et~al\mbox{.}(2011)]%
+        {BDOZ}
+\bibfield{author}{\bibinfo{person}{Rikke Bendlin}, \bibinfo{person}{Ivan Damg{\aa}rd}, \bibinfo{person}{Claudio Orlandi}, {and} \bibinfo{person}{Sarah Zakarias}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{Semi-homomorphic Encryption and Multiparty Computation}. In \bibinfo{booktitle}{\emph{Advances in Cryptology -- EUROCRYPT 2011}}, \bibfield{editor}{\bibinfo{person}{Kenneth~G. Paterson}} (Ed.). \bibinfo{publisher}{Springer Berlin Heidelberg}, \bibinfo{address}{Berlin, Heidelberg}, \bibinfo{pages}{169--188}.
+\newblock
+\showISBNx{978-3-642-20465-4}
+
+
+\bibitem[Bogdanov et~al\mbox{.}(2014)]%
+        {10.1145/2637113.2637119}
+\bibfield{author}{\bibinfo{person}{Dan Bogdanov}, \bibinfo{person}{Peeter Laud}, {and} \bibinfo{person}{Jaak Randmets}.} \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Domain-Polymorphic Programming of Privacy-Preserving Applications}. In \bibinfo{booktitle}{\emph{Proceedings of the Ninth Workshop on Programming Languages and Analysis for Security}} (Uppsala, Sweden) \emph{(\bibinfo{series}{PLAS'14})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{53--65}.
+\newblock
+\showISBNx{9781450328623}
+\urldef\tempurl%
+\url{https://doi.org/10.1145/2637113.2637119}
+\showDOI{\tempurl}
+
+
+\bibitem[Damg{\aa}rd and Orlandi(2010)]%
+        {SPDZ1}
+\bibfield{author}{\bibinfo{person}{Ivan Damg{\aa}rd} {and} \bibinfo{person}{Claudio Orlandi}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Multiparty Computation for Dishonest Majority: From Passive to Active Security at Low Cost}. In \bibinfo{booktitle}{\emph{Advances in Cryptology -- CRYPTO 2010}}, \bibfield{editor}{\bibinfo{person}{Tal Rabin}} (Ed.). \bibinfo{publisher}{Springer Berlin Heidelberg}, \bibinfo{address}{Berlin, Heidelberg}, \bibinfo{pages}{558--576}.
+\newblock
+\showISBNx{978-3-642-14623-7}
+
+
+\bibitem[Damg{\aa}rd et~al\mbox{.}(2012)]%
+        {SPDZ2}
+\bibfield{author}{\bibinfo{person}{Ivan Damg{\aa}rd}, \bibinfo{person}{Valerio Pastro}, \bibinfo{person}{Nigel Smart}, {and} \bibinfo{person}{Sarah Zakarias}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Multiparty Computation from Somewhat Homomorphic Encryption}. In \bibinfo{booktitle}{\emph{Advances in Cryptology -- CRYPTO 2012}}, \bibfield{editor}{\bibinfo{person}{Reihaneh Safavi-Naini} {and} \bibinfo{person}{Ran Canetti}} (Eds.). \bibinfo{publisher}{Springer Berlin Heidelberg}, \bibinfo{address}{Berlin, Heidelberg}, \bibinfo{pages}{643--662}.
+\newblock
+\showISBNx{978-3-642-32009-5}
+
+
+\bibitem[Darais et~al\mbox{.}(2019)]%
+        {darais2019language}
+\bibfield{author}{\bibinfo{person}{David Darais}, \bibinfo{person}{Ian Sweet}, \bibinfo{person}{Chang Liu}, {and} \bibinfo{person}{Michael Hicks}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{A language for probabilistically oblivious computation}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the ACM on Programming Languages}} \bibinfo{volume}{4}, \bibinfo{number}{POPL} (\bibinfo{year}{2019}), \bibinfo{pages}{1--31}.
+\newblock
+
+
+\bibitem[Dockins et~al\mbox{.}(2016)]%
+        {10.1007/978-3-319-48869-1_5}
+\bibfield{author}{\bibinfo{person}{Robert Dockins}, \bibinfo{person}{Adam Foltzer}, \bibinfo{person}{Joe Hendrix}, \bibinfo{person}{Brian Huffman}, \bibinfo{person}{Dylan McNamee}, {and} \bibinfo{person}{Aaron Tomb}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Constructing Semantic Models of Programs with the Software Analysis Workbench}. In \bibinfo{booktitle}{\emph{Verified Software. Theories, Tools, and Experiments}}, \bibfield{editor}{\bibinfo{person}{Sandrine Blazy} {and} \bibinfo{person}{Marsha Chechik}} (Eds.). \bibinfo{publisher}{Springer International Publishing}, \bibinfo{address}{Cham}, \bibinfo{pages}{56--72}.
+\newblock
+\showISBNx{978-3-319-48869-1}
+
+
+\bibitem[Evans et~al\mbox{.}(2018)]%
+        {evans2018pragmatic}
+\bibfield{author}{\bibinfo{person}{David Evans}, \bibinfo{person}{Vladimir Kolesnikov}, \bibinfo{person}{Mike Rosulek}, {et~al\mbox{.}}} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{A pragmatic introduction to secure multi-party computation}.
+\newblock \bibinfo{journal}{\emph{Foundations and Trends{\textregistered} in Privacy and Security}} \bibinfo{volume}{2}, \bibinfo{number}{2-3} (\bibinfo{year}{2018}), \bibinfo{pages}{70--246}.
+\newblock
+
+
+\bibitem[{Galois, Inc.}(2019)]%
+        {swanky}
+\bibfield{author}{\bibinfo{person}{{Galois, Inc.}}} \bibinfo{year}{2019}\natexlab{}.
+\newblock \bibinfo{title}{{swanky}: A suite of rust libraries for secure computation}.
+\newblock \bibinfo{howpublished}{\url{https://github.com/GaloisInc/swanky}}.
+\newblock
+
+
+\bibitem[Gao et~al\mbox{.}(2022)]%
+        {gao2022symmeproof}
+\bibfield{author}{\bibinfo{person}{Shang Gao}, \bibinfo{person}{Zhe Peng}, \bibinfo{person}{Feng Tan}, \bibinfo{person}{Yuanqing Zheng}, {and} \bibinfo{person}{Bin Xiao}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{SymmeProof: Compact zero-knowledge argument for blockchain confidential transactions}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Dependable and Secure Computing}} (\bibinfo{year}{2022}).
+\newblock
+
+
+\bibitem[Goldreich et~al\mbox{.}(1987)]%
+        {goldreich1987play}
+\bibfield{author}{\bibinfo{person}{O Goldreich}, \bibinfo{person}{S Micali}, {and} \bibinfo{person}{A Wigderson}.} \bibinfo{year}{1987}\natexlab{}.
+\newblock \showarticletitle{How to play ANY mental game}. In \bibinfo{booktitle}{\emph{Proceedings of the nineteenth annual ACM symposium on Theory of computing}}. \bibinfo{pages}{218--229}.
+\newblock
+
+
+\bibitem[Haagh et~al\mbox{.}(2018)]%
+        {8429300}
+\bibfield{author}{\bibinfo{person}{H. Haagh}, \bibinfo{person}{A. Karbyshev}, \bibinfo{person}{S. Oechsner}, \bibinfo{person}{B. Spitters}, {and} \bibinfo{person}{P. Strub}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Computer-Aided Proofs for Multiparty Computation with Active Security}. In \bibinfo{booktitle}{\emph{2018 IEEE 31st Computer Security Foundations Symposium (CSF)}}. \bibinfo{publisher}{IEEE Computer Society}, \bibinfo{address}{Los Alamitos, CA, USA}, \bibinfo{pages}{119--131}.
+\newblock
+\showISSN{2374-8303}
+\urldef\tempurl%
+\url{https://doi.org/10.1109/CSF.2018.00016}
+\showDOI{\tempurl}
+
+
+\bibitem[Ishai et~al\mbox{.}(2009)]%
+        {ishai2009zero}
+\bibfield{author}{\bibinfo{person}{Yuval Ishai}, \bibinfo{person}{Eyal Kushilevitz}, \bibinfo{person}{Rafail Ostrovsky}, {and} \bibinfo{person}{Amit Sahai}.} \bibinfo{year}{2009}\natexlab{}.
+\newblock \showarticletitle{Zero-knowledge proofs from secure multiparty computation}.
+\newblock \bibinfo{journal}{\emph{SIAM J. Comput.}} \bibinfo{volume}{39}, \bibinfo{number}{3} (\bibinfo{year}{2009}), \bibinfo{pages}{1121--1152}.
+\newblock
+
+
+\bibitem[Knott et~al\mbox{.}(2021)]%
+        {knott2021crypten}
+\bibfield{author}{\bibinfo{person}{Brian Knott}, \bibinfo{person}{Shobha Venkataraman}, \bibinfo{person}{Awni Hannun}, \bibinfo{person}{Shubho Sengupta}, \bibinfo{person}{Mark Ibrahim}, {and} \bibinfo{person}{Laurens van~der Maaten}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Crypten: Secure multi-party computation meets machine learning}.
+\newblock \bibinfo{journal}{\emph{Advances in Neural Information Processing Systems}}  \bibinfo{volume}{34} (\bibinfo{year}{2021}), \bibinfo{pages}{4961--4973}.
+\newblock
+
+
+\bibitem[Koch et~al\mbox{.}(2020)]%
+        {koch2020privacy}
+\bibfield{author}{\bibinfo{person}{Karl Koch}, \bibinfo{person}{Stephan Krenn}, \bibinfo{person}{Donato Pellegrino}, {and} \bibinfo{person}{Sebastian Ramacher}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Privacy-preserving analytics for data markets using MPC}.
+\newblock In \bibinfo{booktitle}{\emph{IFIP International Summer School on Privacy and Identity Management}}. \bibinfo{publisher}{Springer}, \bibinfo{pages}{226--246}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2023)]%
+        {li2023lilac}
+\bibfield{author}{\bibinfo{person}{John~M Li}, \bibinfo{person}{Amal Ahmed}, {and} \bibinfo{person}{Steven Holtzen}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Lilac: a Modal Separation Logic for Conditional Probability}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the ACM on Programming Languages}} \bibinfo{volume}{7}, \bibinfo{number}{PLDI} (\bibinfo{year}{2023}), \bibinfo{pages}{148--171}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2021)]%
+        {li2021privacy}
+\bibfield{author}{\bibinfo{person}{Xiling Li}, \bibinfo{person}{Rafael Dowsley}, {and} \bibinfo{person}{Martine De~Cock}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Privacy-preserving feature selection with secure multiparty computation}. In \bibinfo{booktitle}{\emph{International Conference on Machine Learning}}. PMLR, \bibinfo{pages}{6326--6336}.
+\newblock
+
+
+\bibitem[Lindell(2017)]%
+        {Lindell2017}
+\bibfield{author}{\bibinfo{person}{Yehuda Lindell}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{How to Simulate It -- A Tutorial on the Simulation Proof Technique}}.
+\newblock \bibinfo{publisher}{Springer International Publishing}, \bibinfo{address}{Cham}, \bibinfo{pages}{277--346}.
+\newblock
+\showISBNx{978-3-319-57048-8}
+\urldef\tempurl%
+\url{https://doi.org/10.1007/978-3-319-57048-8\_6}
+\showDOI{\tempurl}
+
+
+\bibitem[Liu et~al\mbox{.}(2020)]%
+        {liu2020privacy}
+\bibfield{author}{\bibinfo{person}{Jun Liu}, \bibinfo{person}{Yuan Tian}, \bibinfo{person}{Yu Zhou}, \bibinfo{person}{Yang Xiao}, {and} \bibinfo{person}{Nirwan Ansari}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Privacy preserving distributed data mining based on secure multi-party computation}.
+\newblock \bibinfo{journal}{\emph{Computer Communications}}  \bibinfo{volume}{153} (\bibinfo{year}{2020}), \bibinfo{pages}{208--216}.
+\newblock
+
+
+\bibitem[Lu et~al\mbox{.}(2019)]%
+        {lu2019honeybadgermpc}
+\bibfield{author}{\bibinfo{person}{Donghang Lu}, \bibinfo{person}{Thomas Yurek}, \bibinfo{person}{Samarth Kulshreshtha}, \bibinfo{person}{Rahul Govind}, \bibinfo{person}{Aniket Kate}, {and} \bibinfo{person}{Andrew Miller}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Honeybadgermpc and asynchromix: Practical asynchronous mpc and its application to anonymous communication}. In \bibinfo{booktitle}{\emph{Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security}}. \bibinfo{pages}{887--903}.
+\newblock
+
+
+\bibitem[Malkhi et~al\mbox{.}(2004)]%
+        {269581}
+\bibfield{author}{\bibinfo{person}{Dahlia Malkhi}, \bibinfo{person}{Noam Nisan}, \bibinfo{person}{Benny Pinkas}, {and} \bibinfo{person}{Yaron Sella}.} \bibinfo{year}{2004}\natexlab{}.
+\newblock \showarticletitle{{Fairplay{\textemdash}A} Secure {Two-Party} Computation System}. In \bibinfo{booktitle}{\emph{13th USENIX Security Symposium (USENIX Security 04)}}. \bibinfo{publisher}{USENIX Association}, \bibinfo{address}{San Diego, CA}.
+\newblock
+\urldef\tempurl%
+\url{https://www.usenix.org/conference/13th-usenix-security-symposium/fairplay{\textemdash}-secure-two-party-computation-system}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Mitchell et~al\mbox{.}(2012)]%
+        {6266151}
+\bibfield{author}{\bibinfo{person}{John~C. Mitchell}, \bibinfo{person}{Rahul Sharma}, \bibinfo{person}{Deian Stefan}, {and} \bibinfo{person}{Joe Zimmerman}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Information-Flow Control for Programming on Encrypted Data}. In \bibinfo{booktitle}{\emph{2012 IEEE 25th Computer Security Foundations Symposium}}. \bibinfo{pages}{45--60}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1109/CSF.2012.30}
+\showDOI{\tempurl}
+
+
+\bibitem[Orsini(2021)]%
+        {10.1007/978-3-030-68869-1_3}
+\bibfield{author}{\bibinfo{person}{Emmanuela Orsini}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Efficient, Actively Secure {MPC} with a Dishonest Majority: A Survey}. In \bibinfo{booktitle}{\emph{Arithmetic of Finite Fields}}, \bibfield{editor}{\bibinfo{person}{Jean~Claude Bajard} {and} \bibinfo{person}{Alev Topuzo{\u{g}}lu}} (Eds.). \bibinfo{publisher}{Springer International Publishing}, \bibinfo{address}{Cham}, \bibinfo{pages}{42--71}.
+\newblock
+\showISBNx{978-3-030-68869-1}
+
+
+\bibitem[Ozdemir et~al\mbox{.}(2023)]%
+        {SMFF}
+\bibfield{author}{\bibinfo{person}{Alex Ozdemir}, \bibinfo{person}{Gereon Kremer}, \bibinfo{person}{Cesare Tinelli}, {and} \bibinfo{person}{Clark Barrett}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Satisfiability Modulo Finite Fields}. In \bibinfo{booktitle}{\emph{Computer Aided Verification}}, \bibfield{editor}{\bibinfo{person}{Constantin Enea} {and} \bibinfo{person}{Akash Lal}} (Eds.). \bibinfo{publisher}{Springer Nature Switzerland}, \bibinfo{address}{Cham}, \bibinfo{pages}{163--186}.
+\newblock
+\showISBNx{978-3-031-37703-7}
+
+
+\bibitem[Rastogi et~al\mbox{.}(2014)]%
+        {rastogi2014wysteria}
+\bibfield{author}{\bibinfo{person}{Aseem Rastogi}, \bibinfo{person}{Matthew~A Hammer}, {and} \bibinfo{person}{Michael Hicks}.} \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Wysteria: A programming language for generic, mixed-mode multiparty computations}. In \bibinfo{booktitle}{\emph{2014 IEEE Symposium on Security and Privacy}}. IEEE, \bibinfo{pages}{655--670}.
+\newblock
+
+
+\bibitem[Rastogi et~al\mbox{.}(2019)]%
+        {wysstar}
+\bibfield{author}{\bibinfo{person}{Aseem Rastogi}, \bibinfo{person}{Nikhil Swamy}, {and} \bibinfo{person}{Michael Hicks}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Wys*: {A} {DSL} for Verified Secure Multi-party Computations}. In \bibinfo{booktitle}{\emph{8th International Conference on Principles of Security and Trust (POST)}} \emph{(\bibinfo{series}{Lecture Notes in Computer Science}, Vol.~\bibinfo{volume}{11426})}, \bibfield{editor}{\bibinfo{person}{Flemming Nielson} {and} \bibinfo{person}{David Sands}} (Eds.). \bibinfo{publisher}{Springer}, \bibinfo{pages}{99--122}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1007/978-3-030-17138-4\_5}
+\showDOI{\tempurl}
+
+
+\bibitem[Sabelfeld and Sands(2009)]%
+        {sabelfeld2009declassification}
+\bibfield{author}{\bibinfo{person}{Andrei Sabelfeld} {and} \bibinfo{person}{David Sands}.} \bibinfo{year}{2009}\natexlab{}.
+\newblock \showarticletitle{Declassification: Dimensions and Principles}.
+\newblock \bibinfo{journal}{\emph{J. Comput. Secur.}} \bibinfo{volume}{17}, \bibinfo{number}{5} (\bibinfo{date}{oct} \bibinfo{year}{2009}), \bibinfo{pages}{517--548}.
+\newblock
+\showISSN{0926-227X}
+
+
+\bibitem[Skalka and Near(2024)]%
+        {skalka-near-ppdp24}
+\bibfield{author}{\bibinfo{person}{Christian Skalka} {and} \bibinfo{person}{Joseph~P. Near}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Language-Based Security for Low-Level {MPC}}. In \bibinfo{booktitle}{\emph{Proceedings of the ACM Conference on Principles and Practice of Declarative Programming}}.
+\newblock
+
+
+\bibitem[Skalka and Near(2025a)]%
+        {skalka-near-esop25}
+\bibfield{author}{\bibinfo{person}{Christian Skalka} {and} \bibinfo{person}{Joseph~P. Near}.} \bibinfo{year}{2025}\natexlab{a}.
+\newblock \showarticletitle{{SMT}-Boosted Security Types for Low-Level {MPC}}. In \bibinfo{booktitle}{\emph{Proceedings of the European Symposium on Programming}}.
+\newblock
+
+
+\bibitem[Skalka and Near(2025b)]%
+        {skalka-near-esop25-arxiv}
+\bibfield{author}{\bibinfo{person}{Christian Skalka} {and} \bibinfo{person}{Joseph~P. Near}.} \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{SMT-Boosted Security Types for Low-Level MPC}.
+\newblock
+\newblock
+\showeprint[arxiv]{2501.17824}~[cs.CR]
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2501.17824}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Tomaz et~al\mbox{.}(2020)]%
+        {tomaz2020preserving}
+\bibfield{author}{\bibinfo{person}{Antonio Emerson~Barros Tomaz}, \bibinfo{person}{Jose~Claudio Do~Nascimento}, \bibinfo{person}{Abdelhakim~Senhaji Hafid}, {and} \bibinfo{person}{Jose~Neuman De~Souza}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Preserving privacy in mobile health systems using non-interactive zero-knowledge proof and blockchain}.
+\newblock \bibinfo{journal}{\emph{IEEE access}}  \bibinfo{volume}{8} (\bibinfo{year}{2020}), \bibinfo{pages}{204441--204458}.
+\newblock
+
+
+\bibitem[Ye and Delaware(2022)]%
+        {10.1145/3498713}
+\bibfield{author}{\bibinfo{person}{Qianchuan Ye} {and} \bibinfo{person}{Benjamin Delaware}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Oblivious Algebraic Data Types}.
+\newblock \bibinfo{journal}{\emph{Proc. ACM Program. Lang.}} \bibinfo{volume}{6}, \bibinfo{number}{POPL}, Article \bibinfo{articleno}{51} (\bibinfo{date}{jan} \bibinfo{year}{2022}), \bibinfo{numpages}{29}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3498713}
+\showDOI{\tempurl}
+
+
+\end{thebibliography}
